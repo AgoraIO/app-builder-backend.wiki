@@ -38,13 +38,13 @@ This will create the necessary tables and associations that will be needed by th
 
 #### Step 5: Build the server
 
-Run `go build -o build/server`
+Run `go build -o server`
 
 
 
 #### Step 6: Run the binary
 
-You can run the binary by just doing `./build/server`
+You can run the binary by just doing `./server`
 
 Since, the dependencies are statically linked, you can deploy just the binary to the server. However, you have to make sure to keep the config.json in the same directory. 
 
