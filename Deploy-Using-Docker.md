@@ -11,7 +11,7 @@ https://docs.docker.com/compose/install/
 version: 3.7
 services:
     server:
-    		image: samtan/agora-app-builder
+    	image: samtan/agora-app-builder
         container_name: server
         depends_on:
             - database
