@@ -1,15 +1,11 @@
-# Deploying Using Docker
-
-
-
-#### Step 1: Make sure you have docker and docker compose installed. 
+### Step 1: Make sure you have docker and docker compose installed.
 
 https://docs.docker.com/get-docker/
 https://docs.docker.com/compose/install/
 
 
 
-#### Step 2: Use the following docker-compose.yml
+### Step 2: Use the following docker-compose.yml
 
 ```yaml
 version: 3.7
@@ -51,7 +47,7 @@ services:
 
 
 
-#### Step 3: Add the environment variables
+### Step 3: Add the environment variables
 
 You will need a .env file to fill in the variables like so:
 
@@ -75,7 +71,7 @@ SCHEME=
 
 
 
-#### Step 4: Spin up the containers
+### Step 4: Spin up the containers
 
 After setting this up, you will need to run the following command: 
 

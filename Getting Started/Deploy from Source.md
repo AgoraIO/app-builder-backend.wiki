@@ -1,20 +1,16 @@
-# Guide on how to build the source code
-
-
-
-#### Step 1: Clone the source code
+### Step 1: Clone the source code
 
 Clone the source code from https://github.com/samyak-jain/AgoraBackend
 
 
 
-#### Step 2: Setup Credentials
+### Step 2: Setup Credentials
 
 You can choose to setup credentials either by filling up the [configuration file](https://github.com/samyak-jain/AgoraBackend/blob/master/config.json) or by adding them as environment variables. You can see a list of credentials to setup [here](https://github.com/samyak-jain/AgoraBackend/wiki/Credentials)
 
 
 
-#### Step 3: Setup Database
+### Step 3: Setup Database
 
 Agora App Builder uses a Postgresql Database.
 
@@ -26,7 +22,7 @@ Get the connection string like shown here: https://www.postgresql.org/docs/curre
 
 
 
-#### Step 4: Run the Database Migrations
+### Step 4: Run the Database Migrations
 
 Go to the root of the backend project directory and run
 
@@ -36,13 +32,13 @@ This will create the necessary tables and associations that will be needed by th
 
 
 
-#### Step 5: Build the server
+### Step 5: Build the server
 
 Run `go build -o server`
 
 
 
-#### Step 6: Run the binary
+### Step 6: Run the binary
 
 You can run the binary by just doing `./server`
 

@@ -2,7 +2,7 @@
 
 
 
-## Step 1: Get the Agora Credentials
+### Step 1: Get the Agora Credentials
 
 
 
@@ -13,7 +13,7 @@
 
 
 
-## Step 2: Get AWS Credentials
+### Step 2: Get AWS Credentials
 
 
 
@@ -23,8 +23,6 @@ Here's a guide on generating your access key and access secret: https://docs.aws
 
 
 
-## Step 3: Setup Project name on the backend
-
-
+### Step 3: Setup Project name on the backend
 
 You need to set SCHEME as the project name that was set in the [console](https://appbuilder.agora.io)
